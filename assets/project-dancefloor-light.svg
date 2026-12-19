@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="144" viewBox="0 0 900 144" fill="none" role="img" aria-label="Featured project: dancefloor">
+  <title>Featured project: dancefloor</title>
+  <defs>
+    
+    <clipPath id="pcClip-dancefloor">
+      <rect x="0.5" y="0.5" width="899" height="143" rx="12"/>
+    </clipPath>
+    
+  </defs>
+  
+  <g clip-path="url(#pcClip-dancefloor)">
+    <rect x="0.5" y="0.5" width="899" height="143" rx="12" fill="#f8fafc"/>
+    <rect x="0" y="0" width="4" height="144" fill="#ea580c"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="143" rx="12" stroke="#d8e0ea" stroke-width="1"/>
+
+  <text x="28" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.3" fill="#0f172a">dancefloor</text>
+  <circle cx="151.6" cy="36" r="4" fill="#3178c6"/>
+  <text x="161.6" y="40" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748b">TypeScript</text>
+
+  <text x="28" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">Full-stack rhythm-dance app where creators upload choreography &amp; pose data,</text>
+  <text x="28" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">and players perform live while webcam MoveNet scoring tracks accuracy.</text>
+
+  <rect x="28.0" y="99.0" width="61.4" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="37.0" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">Next.js</text><rect x="96.4" y="99.0" width="98.6" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="105.4" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">TensorFlow.js</text><rect x="202.0" y="99.0" width="61.4" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="211.0" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">Neon PG</text><rect x="270.4" y="99.0" width="86.2" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="279.4" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">Better Auth</text><rect x="363.6" y="99.0" width="55.2" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="372.6" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">AWS S3</text>
+  
+  <rect x="654" y="15" width="224" height="114" rx="10" fill="#ffffff" stroke="#e5eaf1" stroke-width="1"/>
+  <rect x="666" y="25" width="54" height="14" rx="7" fill="#fff7ed" stroke="#fdba74" stroke-width="1"/>
+  <text x="693" y="35" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="600" fill="#9a3412">MoveNet</text>
+  <text x="864" y="35" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#059669">● 94%</text>
+  <!-- Skeleton lines -->
+  <line x1="710" y1="65" x2="710" y2="89" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+  <line x1="710" y1="71" x2="690" y2="63" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="710" y1="71" x2="732" y2="81" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="710" y1="89" x2="696" y2="109" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+  <line x1="710" y1="89" x2="726" y2="107" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="710" cy="57" r="6" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="690" cy="63" r="3" fill="#ea580c"/>
+  <circle cx="732" cy="81" r="3" fill="#ea580c"/>
+  <circle cx="696" cy="109" r="3" fill="#d97706"/>
+  <circle cx="726" cy="107" r="3" fill="#d97706"/>
+  <rect x="768" y="89" width="6" height="18" rx="3" fill="#f97316" opacity="0.45"/><rect x="779" y="75" width="6" height="32" rx="3" fill="#f97316" opacity="0.45"/><rect x="790" y="61" width="6" height="46" rx="3" fill="#ea580c" opacity="0.95"/><rect x="801" y="81" width="6" height="26" rx="3" fill="#f97316" opacity="0.45"/><rect x="812" y="55" width="6" height="52" rx="3" fill="#ea580c" opacity="0.95"/><rect x="823" y="69" width="6" height="38" rx="3" fill="#f97316" opacity="0.45"/><rect x="834" y="85" width="6" height="22" rx="3" fill="#f97316" opacity="0.45"/><rect x="845" y="65" width="6" height="42" rx="3" fill="#ea580c" opacity="0.95"/><rect x="856" y="77" width="6" height="30" rx="3" fill="#f97316" opacity="0.45"/>
+  <text x="768" y="119" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" fill="#64748b">SYNC SCORE ENGINE</text>
+
+
+</svg>

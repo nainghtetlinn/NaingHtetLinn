@@ -1,0 +1,52 @@
+name: Update GitHub Profile Assets
+
+on:
+  schedule:
+    # Daily at 06:00 UTC (12:30 PM Myanmar Time)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_assets.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-assets
+  cancel-in-progress: false
+
+jobs:
+  update-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live GitHub metrics & regenerate SVGs
+        env:
+          # Add a PROFILE_TOKEN repo secret (read:user, public_repo) to include private contributions.
+          # Otherwise GITHUB_TOKEN automatically fetches all public stats via GitHub GraphQL/REST API.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_assets.py --fetch
+
+      - name: Commit updated assets if changed
+        run: |
+          if [ -z "$(git status --porcelain assets/)" ]; then
+            echo "No asset changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "chore(profile): refresh live GitHub activity SVGs [skip ci]"
+          git push

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="144" viewBox="0 0 900 144" fill="none" role="img" aria-label="Featured project: naingcn">
+  <title>Featured project: naingcn</title>
+  <defs>
+    
+    <clipPath id="pcClip-naingcn">
+      <rect x="0.5" y="0.5" width="899" height="143" rx="12"/>
+    </clipPath>
+    
+  </defs>
+  
+  <g clip-path="url(#pcClip-naingcn)">
+    <rect x="0.5" y="0.5" width="899" height="143" rx="12" fill="#f8fafc"/>
+    <rect x="0" y="0" width="4" height="144" fill="#059669"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="143" rx="12" stroke="#d8e0ea" stroke-width="1"/>
+
+  <text x="28" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.3" fill="#0f172a">naingcn</text>
+  <circle cx="122.1" cy="36" r="4" fill="#3178c6"/>
+  <text x="132.1" y="40" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748b">TypeScript  ·  ★ 2  ·  1 fork</text>
+
+  <text x="28" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">shadcn/ui-compatible component registry installable via the shadcn CLI,</text>
+  <text x="28" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">paired with a Fumadocs documentation site featuring live code previews.</text>
+
+  <rect x="28.0" y="99.0" width="61.4" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="37.0" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">Next.js</text><rect x="96.4" y="99.0" width="86.2" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="105.4" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">Tailwind v4</text><rect x="189.6" y="99.0" width="67.6" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="198.6" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">Radix UI</text><rect x="264.2" y="99.0" width="67.6" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="273.2" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">Fumadocs</text><rect x="338.8" y="99.0" width="80.0" height="22.0" rx="11.0" fill="#f1f5f9" stroke="#e5eaf1" stroke-width="1"/>
+  <text x="347.8" y="113.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="500" fill="#334155">TypeScript</text>
+  
+  <rect x="654" y="15" width="224" height="114" rx="10" fill="#ffffff" stroke="#e5eaf1" stroke-width="1"/>
+  <!-- Multistep Form stepper -->
+  <line x1="698" y1="33" x2="758" y2="33" stroke="#ea580c" stroke-width="1.8"/>
+  <line x1="774" y1="33" x2="834" y2="33" stroke="#d8e0ea" stroke-width="1.5"/>
+  <circle cx="690" cy="33" r="7" fill="#ea580c"/>
+  <path d="M 687 33 L 689.2 35.2 L 693.2 30.8" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="766" cy="33" r="7" fill="#ffffff" stroke="#ea580c" stroke-width="1.8"/>
+  <circle cx="766" cy="33" r="2.6" fill="#ea580c"/>
+  <circle cx="842" cy="33" r="7" fill="#f1f5f9" stroke="#d8e0ea" stroke-width="1.4"/>
+  <text x="842" y="35.8" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="600" fill="#64748b">3</text>
+  <text x="690" y="50" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.2" fill="#64748b">Info</text>
+  <text x="766" y="50" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.2" font-weight="600" fill="#0f172a">NRC</text>
+  <text x="842" y="50" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.2" fill="#64748b">Done</text>
+
+  <!-- Myanmar NRC segmented input -->
+  <text x="667" y="62" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.0" font-weight="600" fill="#64748b">MYANMAR NRC</text>
+  <rect x="666" y="67" width="200" height="22" rx="6" fill="#f1f5f9" stroke="#ea580c" stroke-width="1"/>
+  <line x1="699" y1="67" x2="699" y2="89" stroke="#d8e0ea" stroke-width="1"/>
+  <line x1="766" y1="67" x2="766" y2="89" stroke="#d8e0ea" stroke-width="1"/>
+  <line x1="806" y1="67" x2="806" y2="89" stroke="#d8e0ea" stroke-width="1"/>
+  <text x="682.5" y="81" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.0" font-weight="600" fill="#0f172a">13/</text>
+  <text x="728" y="81" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.0" fill="#0f172a">TaKaNa</text>
+  <path d="M 755 77 L 758 80 L 761 77" stroke="#64748b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="782" y="81" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.0" fill="#0f172a">(N)</text>
+  <path d="M 795 77 L 798 80 L 801 77" stroke="#64748b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="836" y="81" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.0" fill="#475569">123456</text>
+
+  <!-- shadcn CLI install bar -->
+  <rect x="666" y="97" width="200" height="22" rx="6" fill="#f1f5f9" stroke="#d8e0ea" stroke-width="1"/>
+  <text x="676" y="111" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#64748b">npx shadcn@latest add ...</text>
+
+
+</svg>
