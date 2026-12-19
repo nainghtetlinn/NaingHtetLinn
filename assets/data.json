@@ -16,7 +16,7 @@
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "homepage": "https://dancefloor-sepia.vercel.app",
+      "homepage": "https://dancefloor-v2.vercel.app",
       "pushed_at": "2026-12-12"
     },
     "movie-booking-system": {
@@ -44,44 +44,44 @@
   "languages": [
     {
       "name": "TypeScript",
-      "value": 2037574,
-      "pct": 87.6,
+      "value": 3417019,
+      "pct": 82.8,
       "color": "#3178c6"
     },
     {
       "name": "C++",
-      "value": 114320,
-      "pct": 4.9,
+      "value": 131431,
+      "pct": 3.2,
       "color": "#f34b7d"
     },
     {
-      "name": "Go",
-      "value": 71796,
-      "pct": 3.1,
-      "color": "#00add8"
+      "name": "JavaScript",
+      "value": 125469,
+      "pct": 3.0,
+      "color": "#f1e05a"
     },
     {
       "name": "CSS",
-      "value": 23817,
-      "pct": 1.0,
+      "value": 97159,
+      "pct": 2.4,
       "color": "#a855f7"
     },
     {
-      "name": "Go Template",
-      "value": 22226,
-      "pct": 1.0,
-      "color": "#00add8"
+      "name": "HTML",
+      "value": 80395,
+      "pct": 1.9,
+      "color": "#e34c26"
     },
     {
       "name": "Other",
-      "value": 57408,
-      "pct": 2.5,
+      "value": 274953,
+      "pct": 6.7,
       "color": "#6e7681"
     }
   ],
   "stats": {
-    "contributions_last_year": 1028,
-    "current_streak": 0,
+    "contributions_last_year": 1029,
+    "current_streak": 1,
     "longest_streak": 72,
     "monthly": [
       {
@@ -154,7 +154,7 @@
         "key": "2026-12",
         "label": "Dec",
         "year": 2026,
-        "count": 93
+        "count": 94
       }
     ],
     "days": [
@@ -2010,8 +2010,8 @@
       },
       {
         "date": "2026-12-19",
-        "count": 0,
-        "level": 0
+        "count": 1,
+        "level": 1
       }
     ]
   },
