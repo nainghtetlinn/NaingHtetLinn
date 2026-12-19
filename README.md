@@ -6,7 +6,7 @@
   <img width="100%" src="./assets/hero-dark.svg" alt="Naing Htet Linn — Full-Stack Software Engineer" />
 </picture>
 
-<br />
+<br /><br />
 
 <p>
   <a href="https://drive.google.com/file/d/1dCi3gq9eeEGQdXXRApZZ6fLeAintDvhC/view?usp=drivesdk">
