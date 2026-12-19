@@ -867,7 +867,7 @@ def render_skills(theme_name: str) -> str:
 
 def render_github_stats(data: dict[str, Any], theme_name: str) -> str:
     t = THEMES[theme_name]
-    w, h = 900, 464
+    w, h = 900, 502
     user = data["user"]
     stats = data["stats"]
     langs = data.get("languages", [])
@@ -875,29 +875,23 @@ def render_github_stats(data: dict[str, Any], theme_name: str) -> str:
     days = stats.get("days", [])
     updated = data.get("updated_at", "")
 
-    defs = f"""
-    <linearGradient id="stGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="{t['accent']}"/>
-      <stop offset="100%" stop-color="{t['cyan']}"/>
-    </linearGradient>
+    gx, gy = 15, 18
+    defs = """
     <clipPath id="langBarClip">
-      <rect x="44" y="206" width="370" height="12" rx="6"/>
-    </clipPath>
-    <clipPath id="dashClip">
-      <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="16"/>
+      <rect x="18" y="204" width="393" height="12" rx="6"/>
     </clipPath>
     """
 
-    # Header pill (right-aligned dynamically to card edge x=872)
+    # Header row: updated timestamp (left) + live followers pill (right), no outer card
     f_label = f"{user.get('followers', 0)} followers · Live"
     f_w = approx_text_width(f_label, 10.0) + 32.0
     followers_pill, _ = draw_pill(
-        w - 28 - f_w, 18, f_label,
+        w - 0.5 - f_w, 2, f_label,
         t["emerald_bg"], t["emerald_border"], t["emerald"],
         font_size=10.0, height=22, pad_x=10, dot_color=t["emerald"],
     )
 
-    # Top row: 5 KPI cards
+    # Top row: 5 KPI cards spanning full 900px width (matches render_skills grid)
     kpis = [
         ("CONTRIBUTIONS (1Y)", f"{stats.get('contributions_last_year', 0):,}", "Past 365 days", t["accent"]),
         ("LONGEST STREAK", f"{stats.get('longest_streak', 0)}d", "Consecutive days", t["cyan"]),
@@ -905,36 +899,40 @@ def render_github_stats(data: dict[str, Any], theme_name: str) -> str:
         ("STARS EARNED", f"{user.get('total_stars', 0)}", "Across owned repos", t["amber"]),
         ("PUBLIC REPOS", f"{user.get('public_repos', 0)}", f"{user.get('owner_repos', 62)} original", t["accent2"]),
     ]
-    kw = 160
-    kg = 11
+    kpi_y, kpi_h = 38, 104
+    kw = (w - 4 * gx) / 5.0
     kpi_svg = []
     for i, (label, val, sub, color) in enumerate(kpis):
-        x = 28 + i * (kw + kg)
+        x = i * (kw + gx)
         kpi_svg.append(f"""
-  <rect x="{x}" y="62" width="{kw}" height="82" rx="12" fill="{t['card_alt']}" stroke="{t['border']}" stroke-width="1"/>
-  <rect x="{x + 14}" y="76" width="22" height="3" rx="1.5" fill="{color}"/>
-  <text x="{x + 14}" y="93" font-family="{FONT_MONO}" font-size="8.7" font-weight="600" letter-spacing="0.5" fill="{t['text_muted']}">{esc(label)}</text>
-  <text x="{x + 14}" y="121" font-family="{FONT_SANS}" font-size="25" font-weight="800" fill="{t['text']}">{esc(val)}</text>
-  <text x="{x + 14}" y="135" font-family="{FONT_SANS}" font-size="10.2" fill="{t['text_sec']}">{esc(sub)}</text>
+  <rect x="{x + 0.5:.1f}" y="{kpi_y + 0.5:.1f}" width="{kw - 1:.1f}" height="{kpi_h - 1}" rx="12" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+  <rect x="{x + 16:.1f}" y="{kpi_y + 16}" width="22" height="3" rx="1.5" fill="{color}"/>
+  <text x="{x + 16:.1f}" y="{kpi_y + 36}" font-family="{FONT_MONO}" font-size="8.7" font-weight="600" letter-spacing="0.5" fill="{t['text_muted']}">{esc(label)}</text>
+  <text x="{x + 16:.1f}" y="{kpi_y + 69}" font-family="{FONT_SANS}" font-size="25" font-weight="800" fill="{t['text']}">{esc(val)}</text>
+  <text x="{x + 16:.1f}" y="{kpi_y + 88}" font-family="{FONT_SANS}" font-size="10.2" fill="{t['text_sec']}">{esc(sub)}</text>
 """)
+
+    # Middle row geometry
+    mid_y, mid_h = kpi_y + kpi_h + gy, 146
+    lang_w = 430.0
+    bar_x, bar_y, bar_total_w = 18.0, mid_y + 44, lang_w - 36.0
 
     # Middle Left: Top Languages stacked bar + dot legend
     seg_svg = []
-    sx = 44.0
-    bar_total_w = 370.0
+    sx = bar_x
     total_pct = sum(float(l["pct"]) for l in langs) or 100.0
     for l in langs:
         sw = max(3.0, (float(l["pct"]) / total_pct) * bar_total_w)
-        seg_svg.append(f'<rect x="{sx:.1f}" y="206" width="{sw:.1f}" height="12" fill="{l["color"]}"/>')
+        seg_svg.append(f'<rect x="{sx:.1f}" y="{bar_y}" width="{sw:.1f}" height="12" fill="{l["color"]}"/>')
         sx += sw
 
     lang_rows = []
     for i, l in enumerate(langs[:6]):
         col = i % 2
         row = i // 2
-        lx = 44 if col == 0 else 238
-        rx = 216 if col == 0 else 414
-        ly = 236 + row * 24
+        lx = 18 if col == 0 else 229
+        rx = 200 if col == 0 else 411
+        ly = mid_y + 74 + row * 24
         pct_str = f"{l['pct']:.1f}%" if l["pct"] < 10 and l["pct"] != int(l["pct"]) else f"{round(l['pct'])}%"
         lang_rows.append(
             f'<circle cx="{lx + 5}" cy="{ly + 4}" r="4.2" fill="{l["color"]}"/>'
@@ -943,7 +941,7 @@ def render_github_stats(data: dict[str, Any], theme_name: str) -> str:
         )
 
     # Middle Right: 12-Month Contribution Velocity Bar Chart
-    chart_x, chart_y, chart_w, chart_h = 446, 162, 426, 146
+    chart_x, chart_y, chart_w, chart_h = lang_w + gx, mid_y, w - lang_w - gx, mid_h
     bars_svg = []
     peak_val = max((m["count"] for m in monthly), default=1) or 1
     peak_label = ""
@@ -976,8 +974,8 @@ def render_github_stats(data: dict[str, Any], theme_name: str) -> str:
             )
 
     # Bottom Row: 53-week Contribution Heatmap
-    hm_x, hm_y = 28, 326
-    hm_w, hm_h = 844, 118
+    hm_x, hm_y = 0, mid_y + mid_h + gy
+    hm_w, hm_h = w, 177
     cells_svg = []
     month_labels_svg = []
     if days:
@@ -991,8 +989,8 @@ def render_github_stats(data: dict[str, Any], theme_name: str) -> str:
         if num_weeks > 53:
             padded = padded[(num_weeks - 53) * 7:]
             num_weeks = 53
-        cell = 11
-        step = 15.2
+        cell = 13
+        step = 16.2
         grid_left = hm_x + 22
         grid_top = hm_y + 46
         last_month = None
@@ -1008,9 +1006,9 @@ def render_github_stats(data: dict[str, Any], theme_name: str) -> str:
                     col_first_date = d["date"]
                 lv = max(0, min(4, int(d.get("level", 0))))
                 cx = grid_left + wi * step
-                cy = grid_top + di * 9.0
+                cy = grid_top + di * step
                 cells_svg.append(
-                    f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{cell}" height="7.0" rx="2" fill="{level_colors[lv]}"/>'
+                    f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{cell}" height="{cell}" rx="2" fill="{level_colors[lv]}"/>'
                 )
             if col_first_date:
                 m_num = int(col_first_date[5:7])
@@ -1022,36 +1020,29 @@ def render_github_stats(data: dict[str, Any], theme_name: str) -> str:
                     )
 
     body = f"""
-  <g clip-path="url(#dashClip)">
-    <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="16" fill="{t['card']}"/>
-    <rect x="0" y="0" width="{w}" height="3" fill="url(#stGrad)"/>
-  </g>
-  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="16" stroke="{t['border']}" stroke-width="1"/>
-
-  <text x="28" y="34" font-family="{FONT_SANS}" font-size="16" font-weight="800" fill="{t['text']}">GitHub Engineering Activity</text>
-  <text x="268" y="33" font-family="{FONT_MONO}" font-size="11" fill="{t['text_muted']}">@{esc(user.get('login', USERNAME))}  ·  auto-updated {esc(updated)}</text>
+  <text x="2" y="17" font-family="{FONT_MONO}" font-size="11" fill="{t['text_muted']}">@{esc(user.get('login', USERNAME))}  ·  auto-updated {esc(updated)}</text>
   {followers_pill}
 
   {''.join(kpi_svg)}
 
   <!-- Top Languages panel -->
-  <rect x="28" y="162" width="402" height="146" rx="12" fill="{t['card_alt']}" stroke="{t['border']}" stroke-width="1"/>
-  <text x="44" y="186" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{t['text']}">Top Languages</text>
-  <text x="414" y="186" text-anchor="end" font-family="{FONT_MONO}" font-size="9.5" fill="{t['text_muted']}">% of code</text>
-  <rect x="44" y="206" width="370" height="12" rx="6" fill="{t['track']}"/>
+  <rect x="0.5" y="{mid_y + 0.5:.1f}" width="{lang_w - 1:.1f}" height="{mid_h - 1}" rx="12" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+  <text x="18" y="{mid_y + 24}" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{t['text']}">Top Languages</text>
+  <text x="411" y="{mid_y + 24}" text-anchor="end" font-family="{FONT_MONO}" font-size="9.5" fill="{t['text_muted']}">% of code</text>
+  <rect x="{bar_x:.1f}" y="{bar_y}" width="{bar_total_w:.1f}" height="12" rx="6" fill="{t['track']}"/>
   <g clip-path="url(#langBarClip)">
     {''.join(seg_svg)}
   </g>
   {''.join(lang_rows)}
 
   <!-- Monthly Contribution Velocity panel -->
-  <rect x="{chart_x}" y="{chart_y}" width="{chart_w}" height="{chart_h}" rx="12" fill="{t['card_alt']}" stroke="{t['border']}" stroke-width="1"/>
-  <text x="{chart_x + 18}" y="{chart_y + 24}" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{t['text']}">Monthly Contribution Velocity</text>
-  <text x="{chart_x + chart_w - 18}" y="{chart_y + 24}" text-anchor="end" font-family="{FONT_MONO}" font-size="9.5" fill="{t['accent']}">{esc(peak_label)}</text>
+  <rect x="{chart_x + 0.5:.1f}" y="{chart_y + 0.5:.1f}" width="{chart_w - 1:.1f}" height="{chart_h - 1}" rx="12" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+  <text x="{chart_x + 18:.1f}" y="{chart_y + 24}" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{t['text']}">Monthly Contribution Velocity</text>
+  <text x="{chart_x + chart_w - 18:.1f}" y="{chart_y + 24}" text-anchor="end" font-family="{FONT_MONO}" font-size="9.5" fill="{t['accent']}">{esc(peak_label)}</text>
   {''.join(bars_svg)}
 
   <!-- 52-Week Heatmap panel -->
-  <rect x="{hm_x}" y="{hm_y}" width="{hm_w}" height="{hm_h}" rx="12" fill="{t['card_alt']}" stroke="{t['border']}" stroke-width="1"/>
+  <rect x="{hm_x + 0.5:.1f}" y="{hm_y + 0.5:.1f}" width="{hm_w - 1:.1f}" height="{hm_h - 1}" rx="12" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
   <text x="{hm_x + 22}" y="{hm_y + 21}" font-family="{FONT_SANS}" font-size="11.5" font-weight="700" fill="{t['text']}">52-Week Contribution Heatmap</text>
   <text x="{hm_x + hm_w - 116}" y="{hm_y + 20}" text-anchor="end" font-family="{FONT_MONO}" font-size="8.5" fill="{t['text_muted']}">Less</text>
   <rect x="{hm_x + hm_w - 109}" y="{hm_y + 13}" width="9" height="9" rx="2" fill="{t['hm0']}"/>
