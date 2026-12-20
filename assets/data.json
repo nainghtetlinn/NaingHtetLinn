@@ -17,7 +17,7 @@
       "forks": 0,
       "language": "TypeScript",
       "homepage": "https://dancefloor-v2.vercel.app",
-      "pushed_at": "2026-12-12"
+      "pushed_at": "2026-12-20"
     },
     "movie-booking-system": {
       "stars": 5,
@@ -44,7 +44,7 @@
   "languages": [
     {
       "name": "TypeScript",
-      "value": 3417019,
+      "value": 3424098,
       "pct": 82.8,
       "color": "#3178c6"
     },
@@ -74,14 +74,14 @@
     },
     {
       "name": "Other",
-      "value": 274953,
-      "pct": 6.7,
+      "value": 274738,
+      "pct": 6.6,
       "color": "#6e7681"
     }
   ],
   "stats": {
-    "contributions_last_year": 1031,
-    "current_streak": 1,
+    "contributions_last_year": 1036,
+    "current_streak": 2,
     "longest_streak": 72,
     "monthly": [
       {
@@ -154,45 +154,10 @@
         "key": "2026-12",
         "label": "Dec",
         "year": 2026,
-        "count": 96
+        "count": 101
       }
     ],
     "days": [
-      {
-        "date": "2025-12-14",
-        "count": 7,
-        "level": 2
-      },
-      {
-        "date": "2025-12-15",
-        "count": 4,
-        "level": 1
-      },
-      {
-        "date": "2025-12-16",
-        "count": 2,
-        "level": 1
-      },
-      {
-        "date": "2025-12-17",
-        "count": 4,
-        "level": 1
-      },
-      {
-        "date": "2025-12-18",
-        "count": 9,
-        "level": 2
-      },
-      {
-        "date": "2025-12-19",
-        "count": 3,
-        "level": 1
-      },
-      {
-        "date": "2025-12-20",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-21",
         "count": 0,
@@ -2010,10 +1975,15 @@
       },
       {
         "date": "2026-12-19",
-        "count": 3,
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-20",
+        "count": 4,
         "level": 1
       }
     ]
   },
-  "updated_at": "2026-12-19"
+  "updated_at": "2026-12-20"
 }
