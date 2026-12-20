@@ -9,7 +9,7 @@
 <br /><br />
 
 <p>
-  <a href="https://drive.google.com/file/d/1dCi3gq9eeEGQdXXRApZZ6fLeAintDvhC/view?usp=drivesdk">
+  <a href="https://drive.google.com/file/d/1_2hL5oXKNahdLhBV5A1tXFDSk0OXGdll5RTdrjLCpAA/view">
     <img src="https://img.shields.io/badge/Resume-ea580c?style=for-the-badge" alt="Resume" />
   </a>
   <a href="https://nainghtetlinn.vercel.app">
