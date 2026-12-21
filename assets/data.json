@@ -80,7 +80,7 @@
     }
   ],
   "stats": {
-    "contributions_last_year": 1036,
+    "contributions_last_year": 1007,
     "current_streak": 2,
     "longest_streak": 72,
     "monthly": [
@@ -1982,8 +1982,13 @@
         "date": "2026-12-20",
         "count": 4,
         "level": 1
+      },
+      {
+        "date": "2026-12-21",
+        "count": 0,
+        "level": 0
       }
     ]
   },
-  "updated_at": "2026-12-20"
+  "updated_at": "2026-12-21"
 }
