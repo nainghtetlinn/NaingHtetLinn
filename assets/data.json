@@ -85,12 +85,6 @@
     "longest_streak": 72,
     "monthly": [
       {
-        "key": "2026-01",
-        "label": "Jan",
-        "year": 2026,
-        "count": 106
-      },
-      {
         "key": "2026-02",
         "label": "Feb",
         "year": 2026,
@@ -155,6 +149,12 @@
         "label": "Dec",
         "year": 2026,
         "count": 179
+      },
+      {
+        "key": "2027-01",
+        "label": "Jan",
+        "year": 2027,
+        "count": 0
       }
     ],
     "days": [
@@ -2002,8 +2002,13 @@
         "date": "2026-12-31",
         "count": 6,
         "level": 1
+      },
+      {
+        "date": "2027-01-01",
+        "count": 0,
+        "level": 0
       }
     ]
   },
-  "updated_at": "2026-12-31"
+  "updated_at": "2027-01-01"
 }
